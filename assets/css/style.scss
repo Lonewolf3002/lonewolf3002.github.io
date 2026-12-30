@@ -1,5 +1,7 @@
-// Import the theme first
-@import "jekyll-theme-hacker";
+---
+---
+
+@import "{{ site.theme }}";
 
 // Override theme variables AFTER importing the theme
 body {
