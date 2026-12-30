@@ -4,58 +4,59 @@
 @import "{{ site.theme }}";
 
 /* =========================================
-   LONEWOLF3002 - NEON BLUE THEME
+   LONEWOLF3002 - SUBTLE NEON BLUE THEME
    ========================================= */
 
-/* Main website title */
+/* Website title */
 #project_title,
 header h1,
 header h1 a {
-  color: #00BFFF;
+  color: #29A9E8;
 
   text-shadow:
-    0 0 5px #00BFFF,
-    0 0 10px #00BFFF,
-    0 0 20px #0077FF,
-    0 0 30px #0055CC;
+    0 0 3px rgba(41, 169, 232, 0.45),
+    0 0 7px rgba(41, 169, 232, 0.25);
 }
 
 /* Website description */
 #project_tagline,
 header h2 {
-  color: #66D9FF;
+  color: #75CFFF;
 
   text-shadow:
-    0 0 4px #00BFFF,
-    0 0 8px #0077FF,
-    0 0 15px #0055CC;
+    0 0 3px rgba(117, 207, 255, 0.35),
+    0 0 6px rgba(41, 169, 232, 0.20);
 }
 
-/* Main page headings */
+/* Main content headings */
 section h1,
 section h2,
 section h3,
 h1, h2, h3 {
-  color: #00FFFF;
+  color: #55DDE0;
 
   text-shadow:
-    0 0 5px #00FFFF,
-    0 0 10px #00BFFF,
-    0 0 20px #0077FF;
+    0 0 3px rgba(85, 221, 224, 0.40),
+    0 0 7px rgba(0, 191, 255, 0.20);
+}
+
+/* Horizontal divider beneath header */
+header {
+  border-bottom: 1px dashed #24536B;
 }
 
 /* Links */
 a {
-  color: #00BFFF;
-  text-shadow: 0 0 5px #0077FF;
-}
-
-/* Hover effect */
-a:hover {
-  color: #FFFFFF;
+  color: #29A9E8;
 
   text-shadow:
-    0 0 5px #00FFFF,
-    0 0 15px #00BFFF,
-    0 0 25px #0077FF;
+    0 0 3px rgba(41, 169, 232, 0.25);
+}
+
+/* Link hover */
+a:hover {
+  color: #75CFFF;
+
+  text-shadow:
+    0 0 4px rgba(117, 207, 255, 0.45);
 }
