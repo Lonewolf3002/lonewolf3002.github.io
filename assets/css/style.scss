@@ -146,3 +146,39 @@ header {
   object-fit: contain;
   margin: 0 auto;
 }
+
+/* =========================================
+   IMPROVED SPACING - LONEWOLF'S DEN
+   ========================================= */
+
+/* Space below the main banner image */
+.site-banner {
+    margin-bottom: 25px;
+}
+
+/* Space around navigation buttons */
+.top-navigation {
+    margin-top: 0;
+    margin-bottom: 25px;
+    padding: 15px 10px;
+}
+
+/* Space between navigation and README content */
+#main_content {
+    padding-top: 15px;
+}
+
+/* Improve spacing on smaller screens */
+@media screen and (max-width: 600px) {
+    .site-banner {
+        margin-bottom: 15px;
+    }
+
+    .top-navigation {
+        margin-bottom: 15px;
+    }
+
+    #main_content {
+        padding-top: 10px;
+    }
+}
