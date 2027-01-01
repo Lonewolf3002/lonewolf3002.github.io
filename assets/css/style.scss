@@ -98,3 +98,23 @@ a:hover {
   text-shadow:
     0 0 4px rgba(117, 207, 255, 0.45);
 }
+
+/* =========================================
+   MAIN CONTENT WALLPAPER
+   ========================================= */
+
+body {
+  background-color: #151515;
+}
+
+/* Content below the header divider */
+#main_content {
+  background-image: url('/assets/images/wallpaper.jpg');
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  padding: 20px;
+  border-radius: 4px;
+}
