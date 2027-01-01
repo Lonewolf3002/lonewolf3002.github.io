@@ -39,13 +39,22 @@
 
     <div class="container">
 
-      {% include navigation.html %}
+  <!-- Lonewolf Banner -->
+  <div class="site-banner">
+    <img
+      src="{{ '/assets/images/Lonewolf-Den-Header.png' | relative_url }}"
+      alt="Lonewolf3002 Banner"
+    >
+  </div>
 
-      <section id="main_content">
-        {{ content }}
-      </section>
+  <!-- Navigation Buttons -->
+  {% include navigation.html %}
 
-    </div>
+  <section id="main_content">
+    {{ content }}
+  </section>
+
+</div>
 
   </body>
 </html>
