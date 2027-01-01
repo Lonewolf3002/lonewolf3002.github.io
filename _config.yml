@@ -1,5 +1,4 @@
 theme: jekyll-theme-hacker
 title: Lonewolf3002's Den
-description: Bookmark this to keep an eye on my project updates!
 plugins:
   - jekyll-seo-tag
