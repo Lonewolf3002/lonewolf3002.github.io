@@ -126,3 +126,23 @@ header {
   background-color: transparent;
   background-image: none;
 }
+
+/* =========================================
+   LONEWOLF HEADER BANNER
+   ========================================= */
+
+.site-banner {
+  width: 100%;
+  max-width: 1000px;
+  margin: 25px auto 10px;
+  text-align: center;
+}
+
+.site-banner img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 160px;
+  object-fit: contain;
+  margin: 0 auto;
+}
