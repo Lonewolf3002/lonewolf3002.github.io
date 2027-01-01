@@ -103,18 +103,26 @@ a:hover {
    MAIN CONTENT WALLPAPER
    ========================================= */
 
+/* Wallpaper across the entire page */
 body {
-  background-color: transparent;
-}
-
-/* Content below the header divider */
-#main_content {
+  background-color: #151515;
   background-image: url('/assets/images/Forest-Grey-Wallpaper.jpg');
   background-size: cover;
   background-position: center top;
   background-repeat: no-repeat;
   background-attachment: fixed;
+}
 
-  padding: 20px;
-  border-radius: 4px;
+/* Keep the header dark and separate */
+header {
+  background-color: #151515;
+  background-image: none;
+  border-bottom: 1px dashed #24536B;
+}
+
+/* Allow the wallpaper to show through the content */
+.container,
+#main_content {
+  background-color: transparent;
+  background-image: none;
 }
