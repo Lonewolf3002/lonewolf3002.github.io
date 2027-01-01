@@ -28,31 +28,45 @@ header h2 {
     0 0 6px rgba(41, 169, 232, 0.20);
 }
 
-/* Navigation buttons */
+/* =========================================
+   TOP NAVIGATION BUTTONS
+   ========================================= */
 
 .top-navigation {
   display: flex;
   justify-content: center;
-  gap: 20px;
-  padding: 15px;
-  background-color: #333;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 15px 10px;
+  margin: 0 auto 20px;
+  background-color: transparent;
 }
 
 .top-navigation a {
   display: inline-block;
   padding: 10px 24px;
-  background-color: #2878C8;
-  color: white;
+  background-color: #163B52;
+  color: #75CFFF;
   text-decoration: none;
+  border: 1px solid #29A9E8;
   border-radius: 6px;
   font-weight: bold;
+  text-shadow: none;
+  transition: all 0.2s ease;
 }
 
 .top-navigation a:hover {
-  background-color: #155A96;
+  background-color: #2878C8;
+  color: #FFFFFF;
+  border-color: #75CFFF;
+  text-shadow: 0 0 5px rgba(117, 207, 255, 0.5);
 }
 
-/* Main content headings */
+/* =========================================
+   MAIN CONTENT HEADINGS
+   ========================================= */
+
 section h1,
 section h2,
 section h3,
