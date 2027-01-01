@@ -3,9 +3,9 @@ This webpage was created using Jekkyl, and will likely be updated sporadically. 
 
 <div align="center">
 
-  <a href="https://steamcommunity.com/id/Lonewolf3002" class="button">Webpage 1</a>
-  <a href="https://discord.com/users/Lonewolf3002#5066" class="button">Webpage 2</a>
-  <a href="https://www.reddit.com/user/Lonewolf3002/" class="button">Webpage 3</a>
+  <a href="https://steamcommunity.com/id/Lonewolf3002" class="button">Steam </a>
+  <a href="https://discord.com/users/Lonewolf3002#5066" class="button">Discord </a>
+  <a href="https://www.reddit.com/user/Lonewolf3002/" class="button">Reddit </a>
 
 </div>
 
