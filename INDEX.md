@@ -1,0 +1,24 @@
+<div align="center">
+
+  <a href="https://steamcommunity.com/id/Lonewolf3002" class="button">Steam </a>
+  <a href="https://discord.com/users/Lonewolf3002#5066" class="button">Discord </a>
+  <a href="https://www.reddit.com/user/Lonewolf3002/" class="button">Reddit </a>
+
+</div>
+
+<style>
+.button {
+  display: inline-block;
+  padding: 12px 24px;
+  margin: 10px;
+  background-color: #2878C8;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.button:hover {
+  background-color: #155A96;
+}
+</style>
